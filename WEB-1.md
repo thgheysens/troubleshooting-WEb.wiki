@@ -1,5 +1,5 @@
 # Observations
-Je commence par tester la commande links http://www.woodytoys;lab et elle nous amènent vers le bon site. Je teste ensuite la commande http://blog.woodytoys.lab mais celle-ci ne nous emmène pas sur le bon site, elle nous emmène sur le site www.
+Je commence par tester la commande links http://www.woodytoys.lab et elle nous amènent vers le bon site. Je teste ensuite la commande http://blog.woodytoys.lab mais celle-ci ne nous emmène pas sur le bon site, elle nous emmène sur le site www.
 ### photo preuve 
 
 # Recherche de la source de l'erreur via Wireshark 
